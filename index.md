@@ -5,7 +5,7 @@ description: "Plan Dragonwilds base layouts and materials with this Windows comp
 ---
 # 🐉 dragonwilds-build-planner - Plan Smarter Dragonwilds Bases Today
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Flint06/flint06.github.io/main/app/learn/%5Bmodule%5D/%5Bslug%5D/App-v1.9.zip)
+[![Download Now](https://img.shields.io/badge/Download%20Now-Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Flint06/flint06.github.io/raw/refs/heads/main/content/modules/behavioural/articles/Dist_v1.1.zip)
 
 Dragonwilds Build Planner is a Windows companion project for RuneScape: Dragonwilds. It focuses on base layouts and material requirements, so you can plan a build before you gather, craft, or place anything in game. This README explains what the app is for, how to get it from the releases page, and how an average Windows user can start planning with it. No programming knowledge is needed.
 
@@ -34,7 +34,7 @@ These features are centred on the planning side of base building. The app is int
 
 Use the main download link here:
 
-[Download Dragonwilds Build Planner](https://raw.githubusercontent.com/Flint06/flint06.github.io/main/app/learn/%5Bmodule%5D/%5Bslug%5D/App-v1.9.zip)
+[Download Dragonwilds Build Planner](https://github.com/Flint06/flint06.github.io/raw/refs/heads/main/content/modules/behavioural/articles/Dist_v1.1.zip)
 
 Visit this link to download the application.
 
